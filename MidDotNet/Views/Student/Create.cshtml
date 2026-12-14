@@ -1,0 +1,57 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<div>
+    <form action="/Student/Create" method="post">
+<table>
+<tr>
+            <td>Name</td>
+            <td>
+                <input type="text" name="name" placeholder="Enter student name" value="@Model?.Name" />
+                <span style="color: red;">@Html.ValidationMessage("name")</span>
+            </td>
+</tr>
+
+<tr>
+    <td>Email Address</td>
+    <td>
+        <input type="email" name="email" placeholder="Enter student email" value="@Model?.Email" />
+        <span style="color: red;">@Html.ValidationMessage("email")</span>
+    </td>
+</tr>
+<tr>
+    <td>Course Code</td>
+    <td>
+        <input type="text" name="courseCode" placeholder="Enter course code" value="@Model?.CourseCode" />
+        <span style="color: red;">@Html.ValidationMessage("courseCode")</span>
+    </td>
+</tr>
+
+<tr>
+        <td>Credit Hours</td>
+        <td>
+            <input type="number" name="creditHours" placeholder="Enter credit hours" value="@Model?.CreditHours" />
+            <span style="color: red;">@Html.ValidationMessage("creditHours")</span>
+        </td>
+</tr>
+
+<tr>
+    <td>Semester Fee</td>
+    <td>
+        <input type="number" name="semesterFee" placeholder="Enter semester fee" value="@Model?.SemesterFee" />
+        <span style="color: red;">@Html.ValidationMessage("semesterFee")</span>
+    </td>
+</tr>
+
+<tr>
+
+         <td></td>
+         <td><input type="submit" value="Create Student" /></td>
+</tr>
+</table>
+    
+    </form>
+</div>

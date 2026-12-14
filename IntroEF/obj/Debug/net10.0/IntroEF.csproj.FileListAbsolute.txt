@@ -230,3 +230,4 @@ E:\ASP.NET Core\IntroEF\bin\Debug\net10.0\runtimes\win-arm64\native\msalruntime_
 E:\ASP.NET Core\IntroEF\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
 E:\ASP.NET Core\IntroEF\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
 E:\ASP.NET Core\IntroEF\obj\Debug\net10.0\IntroEF.csproj.Up2Date
+E:\ASP.NET Core\IntroEF\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

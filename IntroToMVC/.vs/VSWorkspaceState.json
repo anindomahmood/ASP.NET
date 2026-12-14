@@ -1,7 +1,10 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\Controllers",
+    "\\Views",
+    "\\Views\\student"
   ],
-  "SelectedNode": "\\IntroToMVC.slnx",
+  "SelectedNode": "\\Views\\student\\Details.cshtml",
   "PreviewInSolutionExplorer": false
 }
